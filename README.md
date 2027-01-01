@@ -4,4 +4,4 @@ Python interface for controlling the [Illuminate](https://github.com/zfphil/illu
 
 All units to this interface are in SI units.
 
-Copyright (C) 2018-2022, Ramona Optics, Inc.
+Copyright (C) 2018-2027, Ramona Optics, Inc.
